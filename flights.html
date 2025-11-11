@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flight Checker</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <button id="themeToggle" class="btn btn-light ml-2">Toggle Theme</button>
+
+    <div class="logo">Flight Reservation System</div>
+    <div class="nav-links">
+      <a href="index.html" class="text-white mx-2">Home</a>
+      <a href="services.html" class="text-white mx-2">Services</a>
+      <a href="contact.html" class="text-white mx-2">Contact</a>
+      <a href="booking.html" class="text-white mx-2">Booking</a>
+      <a href="team.html" class="text-white mx-2">Team</a>
+      <a href="login.html" class="text-white mx-2">Login</a>
+    </div>
+  </header>
+
+  <main class="container mt-5 text-center">
+    <h2>✈️ Flight Checker</h2>
+    <p>Enter your departure city to see available flights.</p>
+
+    <div class="form-group mt-4">
+      <input type="text" id="departureInput" class="form-control" placeholder="Enter departure city" />
+      <button id="searchBtn" class="btn btn-primary mt-3">Search Flights</button>
+      <button id="checkWeatherBtn" class="btn btn-primary mt-3">Check Weather</button>
+
+      <div id="flightResults"></div>
+      <div id="weatherBox"></div>
+    </div>
+
+  </main>
+
+  <footer class="portfolio-footer">
+    © 2025 Nurai’s Portfolio | All rights reserved
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

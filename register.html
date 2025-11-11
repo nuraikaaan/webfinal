@@ -1,0 +1,41 @@
+<!-- register.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" /><link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+  <button id="themeToggle" class="btn btn-light ml-2">Toggle Theme</button>
+  <div class="logo">Flight Reservation System</div>
+  <div class="nav-links">
+    <a href="index.html" class="text-white mx-2">Home</a>
+    <a href="services.html" class="text-white mx-2">Services</a>
+    <a href="contact.html" class="text-white mx-2">Contact</a>
+    <a href="booking.html" class="text-white mx-2">Booking</a>
+    <a href="team.html" class="text-white mx-2">Team</a>
+    <a href="login.html" class="text-white mx-2">Login</a>
+  </div>
+</header>
+
+  <main class="container mt-5">
+    <h2>Create Account</h2>
+    <form id="registerForm" class="col-md-5">
+        <input class="form-control mb-2" type="name" id="name" placeholder="Full Name" required />
+        <div class="invalid-feedback">Name must be at least 2 characters.</div>
+
+        <input class="form-control mb-2" type="email" id="regEmail" placeholder="Email" required />
+        <div class="invalid-feedback">Please enter a valid email.</div>
+
+        <input class="form-control mb-2" type="password" id="regPassword" placeholder="Password" required />
+        <button class="btn btn-primary">Register</button>
+    </form>
+  </main>
+
+  <footer class="portfolio-footer">© 2025 Nurai’s Portfolio | All rights reserved</footer>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
